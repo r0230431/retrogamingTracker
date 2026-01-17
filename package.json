@@ -11,6 +11,7 @@
     "format": "prettier --write ./src",
     "preview": "vite preview"
   },
+  "homepage": "https://www.elsvr-portfolio.be/react-retrogaming-tracker",
   "dependencies": {
     "@nextui-org/react": "^2.4.8",
     "framer-motion": "^11.11.9",
